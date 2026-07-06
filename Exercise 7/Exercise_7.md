@@ -50,9 +50,9 @@ Although these iterations occasionally felt slow, they were the only way to actu
 
 ###  Export, Slicing, and Print Orientation
 
-Once the geometry was finalized, I exported the model from Onshape in STEP format. The STEP file kept the design editable for future changes and for 3D printing. The finished part came out to a compact 25.4 × 9.5 × 6.35 mm envelope — small enough that material use was never really a concern, more a question of getting the fit right.
+Once the geometry was finalized, I exported the model from Onshape in both STEP and STL formats. The STEP file kept the design editable for future changes, while the STL file provided the triangulated mesh needed for 3D printing. The finished part came out to a compact 25.4 × 9.5 × 6.35 mm envelope — small enough that material use was never really a concern, more a question of getting the fit right.
 
-I brought the file into QIDI Studio to finish preparing it for printing on a QIDI Q2 Printer. I set the part flat on the build plate, which meant no support material was needed, and used a 0.2 mm layer height with 2 perimeter walls and 15% infill in PLA — enough to keep the small part solid without over-building it. The slicer estimated the job at 15 minutes 50 seconds, using about 1.05 g of filament—roughly 35 cm, which I checked against the exercise's material limit before submitting the job as a 3MF file.
+I brought the file into QIDI Studio to finish preparing it for printing on a QIDI Q2 Printer. I set the part flat on the build plate, which meant no support material was needed, and used a 0.2 mm layer height with 2 perimeter walls and 15% infill in PLA — enough to keep the small part solid without over-building it. The slicer estimated the job at 5 minutes 51 seconds, using about 1.05 g of filament—roughly 35 cm, which I checked against the exercise's material limit before submitting the job as a 3MF file.
 
 ####  Preparing the accessory for fabrication using QIDI Studio
 
