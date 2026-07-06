@@ -63,7 +63,7 @@ I brought the file into QIDI Studio to finish preparing it for printing on a QID
 
 After the design files were submitted, the clip was fabricated using the lab's FDM printer. Since printing was carried out separately during the lab session, I picked up the finished part a few days later to check it over.
 
-Seeing the physical part for the first time was genuinely satisfying, since it marked the point where the design stopped being just a CAD model and slicer preview and became something real. Holding the printed clip made it clear how directly the choices made throughout modelling — the hook depth, the loop diameter, the overall size — carried through into the finished part.
+Seeing the physical part for the first time was genuinely satisfying, since it marked the point where the design stopped being just a CAD model and slicer preview and became something real. Holding the printed clip made it clear how directly the choices made throughout modelling — the hook depth, the loop diameter, the overall size carried through into the finished part.
 
 The printed clip matched the CAD model closely, right down to the compact 25.4 × 9.5 × 6.35 mm size, which confirmed that the full workflow, from modelling through slicing to fabrication, had come together the way it was meant to.
 
