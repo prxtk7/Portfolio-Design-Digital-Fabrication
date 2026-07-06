@@ -17,7 +17,7 @@ The buzzer was connected to digital pin 13 on the Arduino through a current-limi
 
 <img width="500 " height="800" alt="Sub-Circuit 1" src="https://github.com/user-attachments/assets/563f031a-68cd-41eb-80d3-eb71e0671203" />
 
-###  Demonstration
+####  Demonstration
 
 https://github.com/user-attachments/assets/879854c3-4b5f-4d25-afbb-ef6e90cfabf7
 
@@ -160,7 +160,7 @@ Alarm Rings!
 
 <img width="500" height="500" alt="Arduino_Alarm_Final_State" src="https://github.com/user-attachments/assets/f0f94c58-c21b-42d5-b870-a44a0a825d2b" />
 
-####  Observations
+###  Observations
 - The system successfully executed all major requirements: tracking real-time clock data, configuring alarms with push buttons, providing LCD feedback, and triggering the buzzer alarm.
 - The project demonstrated how multiple electronic components can be integrated using an Arduino to process real-time information while remaining responsive to user inputs.
 - Testing highlighted that combining RTC communication, button inputs, LCD screens, and actuators into one cohesive unit requires organized hardware wiring and structured program logic to function reliably.
