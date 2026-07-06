@@ -3,13 +3,11 @@
 
 
 ##  Overview
-This exercise covered the full digital fabrication pipeline, starting with an introduction to parametric Computer-Aided Design (CAD) in Onshape and ending with the design, preparation, and fabrication of a functional 3D printed accessory.
+This exercise covered the full additive manufacturing pipeline, starting with parametric computer-aided design (CAD) in Onshape and concluding with the fabrication of a functional 3D-printed accessory.
 
-Before the lab session, I worked through a self-study module to get familiar with the basics of parametric modelling and the Onshape platform. These introductory lessons gave me the grounding I needed to build a design of my own before moving on to slicing and Fused Deposition Modelling (FDM) 3D printing.
+Before the lab session, a self-study module provided the necessary foundation in parametric modeling and the cloud-based Onshape platform. Using these core principles, I designed a compact desk cable clamp to secure a phone charging cable in place.
 
-Once the training was complete, I designed a small desk accessory: a cable clamp built to keep a phone charging cable held in place on a desk instead of sliding around or falling off the edge. The finished model was exported for manufacturing, prepared using QIDI Studio, and printed on the lab's 3D printers.
-
-This exercise was my first hands-on run through the entire engineering workflow, from an initial concept, through CAD modelling and print preparation, to testing a physical, manufactured part.
+The completed model was exported, prepared using QIDI Studio slicing software, and fabricated on the laboratory's 3D printers. Ultimately, this project provided my first hands-on experience with the entire engineering workflow—bridging the gap between initial concept, CAD modeling, print preparation, and final physical evaluation.
 
 
 ---
