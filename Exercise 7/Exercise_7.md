@@ -24,7 +24,7 @@ This kept the project focused on a clean, minimal part that solved a genuine eve
 
 ###  Turning the Idea into a Model
 
-Although the finished design looks simple, getting there took a few passes. Before modelling in Onshape, I sketched out a rough concept, thinking through how the hook would need to grip the edge firmly enough to stay put on its own, while the loop needed to be sized so a cable could be threaded through without being loose enough to slide back out.
+Although the finished design looks simple, getting there took a few passes. Before modelling in Onshape, I sketched out a rough concept, thinking through how the hook would need to grip the edge firmly enough to stay put on its own, while the loop needed to be sized so a cable could be threaded through.
 
 Since this was my first real design task in parametric CAD, turning that idea into a fully defined 3D model was one of the more challenging parts of the exercise. Getting the hook depth and the loop diameter to work together — one dimension affecting how the other behaved — meant the design came together gradually through a few rounds of adjustment rather than in one attempt.
 
