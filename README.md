@@ -1,5 +1,6 @@
 # Digital Design & Fabrication Portfolio
 
+
 ## Student Details
 - Name: Pratheek Nand
 - Program: M.Sc. Engineering of Socio-Technical Systems
@@ -12,13 +13,13 @@
 ## Table of Contents
 | Section | Topic |
 |---|---|
-| [Onshape CAD Self-Study](<Onshape CAD Self Study/Onshape_CAD.md>) | Parametric CAD fundamentals |
 | [Exercise 1](<Exercise 1/Exercise_1.md>) | Electrical Circuits |
 | [Exercise 2](<Exercise 2/Exercise_2.md>) | Introduction to Arduino |
 | [Exercise 3](<Exercise 3/Exercise_3.md>) | Sensors & Actuators |
 | [Exercise 4](<Exercise 4/Exercise_4.md>) | E-Textiles |
 | [Exercise 5](<Exercise 5/Exercise_5.md>) | CNC Milling |
 | [Exercise 6](<Exercise 6/Exercise_6.md>) | Laser Cut Business Card |
+| [Onshape CAD Self-Study](<Onshape CAD Self Study/Onshape_CAD.md>) | Parametric CAD fundamentals |
 | [Exercise 7](<Exercise 7/Exercise_7.md>) | 3D Printing |
 
 ---
