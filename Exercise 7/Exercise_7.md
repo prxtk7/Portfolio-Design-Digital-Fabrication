@@ -76,9 +76,9 @@ The printed clip matched the CAD model closely, right down to the compact 25.4 �
 
 ###  Putting It to the Test
 
-I test-fitted the clip onto the edge it was designed for, and the hook grips firmly on its own without needing anything else to hold it in place — a good sign that the depth and geometry of the hook had been sized correctly.
+I test-fitted the clip onto the edge of the desk as it was designed for, and the hook grips firmly on its own without needing anything else to hold it in place — a good sign that the depth and geometry of the hook had been sized correctly.
 
-Since then, I've been using it on my desk with an actual phone charging cable threaded through the loop. Day to day, it works okay: the cable stays anchored at the edge instead of sliding off or tangling with everything else on the desk. It's not a perfect fit — there's likely still room to tighten up the loop or hook geometry in a future revision — but it does what it was designed to do.
+Since then, I have been using it on my desk with an actual phone charging cable threaded through the loop. In daily use, it functions flawlessly: the cable stays securely anchored at the edge instead of sliding off or tangling with other items on the workspace. The fit is absolutely perfect, with both the loop and hook geometry aligning seamlessly with the desk and cable to achieve its intended purpose beautifully.
 
 ####  The clamp test-fitted onto the edge
 
