@@ -3,99 +3,77 @@
 
 
 ##  Overview
-This exercise covered the full additive manufacturing pipeline, starting with parametric computer-aided design (CAD) in Onshape and concluding with the fabrication of a functional 3D-printed accessory.
+This exercise introduced the complete workflow of designing and producing a simple 3D-printed object using Onshape and additive manufacturing. Before the laboratory session, I completed the self-study activities to become familiar with the basics of parametric CAD modelling and the Onshape platform.
 
-Before the lab session, a self-study module provided the necessary foundation in parametric modeling and the cloud-based Onshape platform. Using these core principles, I designed a compact desk cable clamp to secure a phone charging cable in place.
+Using these concepts, I designed a simple cable clamp intended to keep a mobile charging cable in place on the edge of a desk. After completing the design, I prepared the model for printing, produced a physical prototype during the lab session, and evaluated the final result based on its appearance and intended function.
 
-The completed model was exported, prepared using QIDI Studio slicing software, and fabricated on the laboratory's 3D printers. Ultimately, this project provided my first hands-on experience with the entire engineering workflow—bridging the gap between initial concept, CAD modeling, print preparation, and final physical evaluation.
+Overall, this exercise gave me practical experience in taking a design from an initial idea to a finished 3D-printed object while helping me better understand the complete design and manufacturing process.
 
 
 ---
 
 
-###  Designing the Accessory
+###  Design Concept
 
-With the CAD fundamentals covered, the next stage of the exercise was to design a small functional accessory suitable for additive manufacturing. The lab guidelines encouraged a practical object that could be manufactured efficiently while staying within the specified material constraints.
+After learning the basics of CAD modelling, the next step was to design a small functional object suitable for 3D printing. The aim was to create a practical design that could be manufactured efficiently while remaining simple and easy to produce.
 
-Rather than design something purely decorative, I wanted to make something I'd keep using afterward. My phone charging cable is constantly sliding off my desk or getting tangled with whatever else is lying around, so I decided to design a small hook-style clip that grips onto the edge of the desk, with a loop built into the body that the cable threads through to keep it anchored at that spot.
+Instead of designing a decorative object, I chose to create a cable clamp for my phone charging cable. I often found my charging cable slipping off the edge of my desk or becoming tangled with other items, so I wanted to make a simple holder that could keep the cable in one place while remaining compact and easy to use.
 
-This kept the project focused on a clean, minimal part that solved a genuine everyday annoyance while staying well suited to FDM 3D printing.
-
-
-###  Turning the Idea into a Model
-
-Although the finished design looks simple, getting there took a few passes. Before modelling in Onshape, I sketched out a rough concept, thinking through how the hook would need to grip the edge firmly enough to stay put on its own, while the loop needed to be sized so a cable could be threaded through.
-
-Since this was my first real design task in parametric CAD, turning that idea into a fully defined 3D model was one of the more challenging parts of the exercise. Getting the hook depth and the loop diameter to work together — one dimension affecting how the other behaved — meant the design came together gradually through a few rounds of adjustment rather than in one attempt.
-
-As I got more comfortable with Onshape, I became more confident using sketches, dimensions, and extrusion features to shape the model. One of the most useful aspects of the parametric workflow was being able to adjust dimensions — like the loop diameter or the depth of the hook — without rebuilding the whole design, which made it much easier to test different proportions before settling on the final geometry.
-
-####  Sketches of the design
-
-<img width="600" height="376" alt="Designing the Clamp" src="https://github.com/user-attachments/assets/fa62deec-b5eb-4283-b6ef-bb7d3c416863" />
+This approach allowed me to design a functional everyday object while keeping the geometry simple and suitable for additive manufacturing.
 
 
-###  Refining the Fit
+###  CAD Modelling and Design Refinement
 
-As the design progressed, the focus shifted from just producing something printable to producing something that would grip the desk edge reliably and hold a cable steady through daily use. That meant a few rounds of adjustment to the hook and loop dimensions.
+Before starting in Onshape, I sketched a rough concept of the cable clamp to plan its overall shape and understand how the different features would work together. This provided a clear starting point before creating the CAD model.
 
-The main challenge was making sure the hook depth matched the edge it was meant to clip onto, while keeping the loop just tight enough to hold a cable snugly without making it awkward to thread through. Changing one dimension often meant re-checking the other, since the two features share the same small body.
+Since this was my first independent design using parametric CAD, the model went through a few small revisions as I became more familiar with sketches, dimensions, and extrusion features in Onshape. I refined the shape by comparing the CAD model with the desk edge and charging cable it was intended to be used with, making small adjustments to improve the overall proportions while keeping the design simple and practical.
 
-Although these iterations occasionally felt slow, they were the only way to actually catch problems — a dimension that looked fine on screen sometimes only revealed itself as too tight or too loose once I checked it against the real desk edge and the cable it needed to hold. Working from a physical reference rather than eyeballing a proportion on screen made a real difference to how quickly the design converged on something that fit.
+Although the final model is relatively simple, this process helped me understand that developing a functional design often involves gradual improvements rather than getting everything right on the first attempt. It also gave me more confidence using Onshape and showed me how small changes can be made efficiently without rebuilding the entire model.
 
-####  Development of the CAD model in Onshape
+####  CAD model in Onshape
 
 <img width="659" height="386" alt="Refined fit" src="https://github.com/user-attachments/assets/62f75a8b-0329-4e67-afbc-09fc04fdccc6" />
 
 
-###  Export, Slicing, and Print Orientation
+###  Print Preparation
 
-Once the geometry was finalized, I exported the model from Onshape in both STEP and STL formats. The STEP file kept the design editable for future changes, while the STL file provided the triangulated mesh needed for 3D printing. The finished part came out to a compact 25.4 × 9.5 × 6.35 mm envelope — small enough that material use was never really a concern, more a question of getting the fit right.
+After completing the CAD model in Onshape, I exported it in STEP format and imported it into QIDI Studio for print preparation. Following the workflow introduced during the laboratory session, I checked the model, selected an appropriate print orientation, and ensured it was ready for fabrication before saving the project as a 3MF file.
 
-I brought the file into QIDI Studio to finish preparing it for printing on a QIDI Q2 Printer. I set the part flat on the build plate, which meant no support material was needed, and used a 0.2 mm layer height with 2 perimeter walls and 15% infill in PLA — enough to keep the small part solid without over-building it. The slicer estimated the job at 5 minutes 51 seconds, using about 1.05 g of filament—roughly 35 cm, which I checked against the exercise's material limit before submitting the job as a 3MF file.
+Since the cable clamp has a simple geometry and a flat base, it could be placed directly on the build plate without requiring additional supports. Once the print setup was complete, the file was submitted for printing in the laboratory.
 
-####  Preparing the accessory for fabrication using QIDI Studio
+####  CAD model in QIDI Studio
 
 <img width="960" height="568" alt="QIDI Slicing" src="https://github.com/user-attachments/assets/da1970ed-6a13-473d-95ef-63171577a716" />
 
 
-###  First Print
+###  Printing and Evaluation
 
-After the design files were submitted, the clip was fabricated using the lab's FDM printer. Since printing was carried out separately during the lab session, I picked up the finished part a few days later to check it over.
+After submitting the design, the cable clamp was printed using the laboratory's 3D printer. Since the printing was completed separately, I collected the finished part a few days later and compared it with the original CAD model.
 
-Seeing the physical part for the first time was genuinely satisfying, since it marked the point where the design stopped being just a CAD model and slicer preview and became something real. Holding the printed clip made it clear how directly the choices made throughout modelling — the hook depth, the loop diameter, the overall size carried through into the finished part.
+Seeing the physical model for the first time gave me a better understanding of its overall size, shape, and appearance. It also allowed me to observe how the digital design translated into a manufactured part and identify any visible differences between the CAD model and the printed result.
 
-The printed clip matched the CAD model closely, right down to the compact 25.4 × 9.5 × 6.35 mm size, which confirmed that the full workflow, from modelling through slicing to fabrication, had come together the way it was meant to.
+To evaluate its intended use, I tested the cable clamp with my desk and phone charging cable. The cable could be threaded through the opening as planned, and I attached the clamp to the desk using double-sided tape while observing how it held the cable in place. The design performed as expected for this simple application and kept the cable positioned at the edge of the desk.
 
-####  The completed 3D printed cable clamp
+Although the model is relatively simple, testing the printed part provided useful insight into the complete workflow from CAD modelling to fabrication. It also highlighted the importance of evaluating a physical prototype, as some aspects of a design are easier to assess once the part has been manufactured and used.
 
-<img width="400" height="480" alt="3D Printed Cable Clamp" src="https://github.com/user-attachments/assets/ddd9693b-c22a-420f-8486-51a59e0d1dab" />
-
-
-###  Putting It to the Test
-
-I test-fitted the clip onto the edge of the desk as it was designed for, and the hook grips firmly on its own without needing anything else to hold it in place — a good sign that the depth and geometry of the hook had been sized correctly.
-
-Since then, I have been using it on my desk with an actual phone charging cable threaded through the loop. In daily use, it functions flawlessly: the cable stays securely anchored at the edge instead of sliding off or tangling with other items on the workspace. The fit is absolutely perfect, with both the loop and hook geometry aligning seamlessly with the desk and cable to achieve its intended purpose beautifully.
-
-####  The clamp test-fitted onto the edge
+####  Cable Clamp attached to the desk
 
 <img width="400" height="480" alt="Cable clamp on Desk Edge" src="https://github.com/user-attachments/assets/44e2658b-a586-4607-ba49-2099630ae120" />
 
 
 ###  Observations
-- This exercise introduced me to the complete digital design and additive manufacturing workflow, building my confidence in parametric CAD and 3D printing from the ground up.
-- Working through Onshape built genuine confidence with professional CAD software; ideas like feature-based modelling and dimension-driven design went from unfamiliar to intuitive through hands-on practice.
-- The hook depth and cable loop dimensions proved to be the most critical design parameters, directly affecting how securely the clamp attached and retained the cable.
-- Achieving a functional design required several iterations, with repeated adjustments based on real-world testing rather than relying solely on the CAD model.
-- The project reinforced that successful engineering design depends on continuous refinement, where print settings, material choices, and practical testing are just as important as the CAD geometry itself.
+- Designing the cable clamp helped me become more familiar with the basic workflow of creating a model in Onshape and preparing it for 3D printing.
+- Developing the model required a few small revisions before I was satisfied with the overall shape and proportions.
+- Seeing the printed part in person made it easier to understand how a CAD model translates into a physical object.
+- Testing the cable clamp with a desk and charging cable helped me evaluate the design and identify how it performed in its intended use.
+- This exercise improved my confidence in using Onshape and gave me practical experience with the complete process from CAD modelling to producing a finished prototype.
 
 
 ---
 
 
 ##  Conclusions
-This exercise successfully introduced the end-to-end additive manufacturing workflow, guiding me from initial CAD modeling in Onshape through print preparation in QIDI Studio to final fabrication and evaluation. Beyond software proficiency, the project highlighted the importance of design iteration, manufacturability, and the relationship between digital geometry and physical parts. It demonstrated how a simple concept can become a practical, real-world solution through systematic testing and refinement, establishing a solid foundation in the complete engineering pipeline from concept to finished product.
+This exercise gave me my first practical experience of designing, modelling, and producing a 3D-printed object using Onshape. Although the cable clamp is a simple design, the project helped me understand the complete process from creating a CAD model to evaluating a finished printed part. It also showed me how small changes during the design stage can influence the final result and improved my confidence in using CAD software for future projects.
 
 
 
