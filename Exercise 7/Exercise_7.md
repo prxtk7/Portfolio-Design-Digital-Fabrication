@@ -7,8 +7,7 @@ This exercise introduced the complete workflow of designing and producing a simp
 
 Using these concepts, I designed a simple cable clamp intended to keep a mobile charging cable in place on the edge of a desk. After completing the design, I prepared the model for printing, produced a physical prototype during the lab session, and evaluated the final result based on its appearance and intended function.
 
-Overall, this exercise gave me practical experience in taking a design from an initial idea to a finished 3D-printed object while helping me better understand the complete design and manufacturing process.
-
+Overall, this exercise gave me practical experience in taking a design from an initial idea to a finished 3D-printed object while helping me better understand the process of designing and producing a simple 3D-printed object.
 
 ---
 
@@ -28,7 +27,7 @@ Before starting in Onshape, I sketched a rough concept of the cable clamp to pla
 
 Since this was my first independent design using parametric CAD, the model went through a few small revisions as I became more familiar with sketches, dimensions, and extrusion features in Onshape. I refined the shape by comparing the CAD model with the desk edge and charging cable it was intended to be used with, making small adjustments to improve the overall proportions while keeping the design simple and practical.
 
-Although the final model is relatively simple, this process helped me understand that developing a functional design often involves gradual improvements rather than getting everything right on the first attempt. It also gave me more confidence using Onshape and showed me how small changes can be made efficiently without rebuilding the entire model.
+Although the final model is relatively simple, this process helped me understand that developing a design often involves making small improvements rather than getting everything right on the first attempt. It also gave me more confidence using Onshape and showed me how small changes can be made efficiently without rebuilding the entire model.
 
 ####  CAD model in Onshape
 
@@ -73,7 +72,7 @@ Although the model is relatively simple, testing the printed part provided usefu
 
 
 ##  Conclusions
-This exercise gave me my first practical experience of designing, modelling, and producing a 3D-printed object using Onshape. Although the cable clamp is a simple design, the project helped me understand the complete process from creating a CAD model to evaluating a finished printed part. It also showed me how small changes during the design stage can influence the final result and improved my confidence in using CAD software for future projects.
+This exercise gave me my first practical experience of designing, modelling, and producing a 3D-printed object using Onshape. Although the cable clamp is a simple design, the project helped me understand the complete process from creating a CAD model to evaluating a finished printed part. It also improved my confidence in using Onshape and helped me understand how a simple CAD model can be turned into a physical object through 3D printing.
 
 
 
