@@ -19,8 +19,8 @@
 | [Exercise 4](<Exercise 4/Exercise_4.md>) | E-Textiles |
 | [Exercise 5](<Exercise 5/Exercise_5.md>) | CNC Milling |
 | [Exercise 6](<Exercise 6/Exercise_6.md>) | Laser Cut Business Card |
-| [Onshape CAD Self-Study](<Onshape CAD Self Study/Onshape_CAD.md>) | Parametric CAD fundamentals |
 | [Exercise 7](<Exercise 7/Exercise_7.md>) | 3D Printing |
+| [Onshape CAD Self-Study](<Onshape CAD Self Study/Onshape_CAD.md>) | Parametric CAD fundamentals |
 
 ---
 
