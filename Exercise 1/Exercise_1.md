@@ -3,11 +3,11 @@
 
 
 ##  Overview
-This exercise provided a practical introduction to the fundamentals of electronics through hands-on experimentation with breadboards, LEDs, resistors, switches, potentiometers, and MOSFET transistors.
+This exercise introduced the basic concepts of electronic circuits through a series of practical breadboard activities. Using components such as LEDs, resistors, switches, potentiometers, and a MOSFET, I assembled different circuits and observed how each component affected their operation.
 
-As my first time working directly with hardware, navigating breadboard paths initially felt unfamiliar. However, through iterative assembly, testing, and troubleshooting with a multimeter, I developed a solid grounding in how components regulate current, control voltage, and manipulate circuit behavior.
+Throughout the exercise, I used a multimeter to record voltage measurements and compare the behaviour of the circuits under different conditions. The later tasks also introduced PWM control and the use of a MOSFET to operate an LED strip.
 
-The workflow progressed from basic switch-operated loops to more advanced configurations, exploring transistor-based control and Pulse Width Modulation (PWM) for variable LED brightness. The following sections document the assembly process, empirical measurements, and core insights gained from each task.
+Overall, this exercise gave me my first hands-on experience with assembling, testing, and troubleshooting simple electronic circuits, helping me better understand the relationship between circuit components and their behaviour.
 
 
 ---
@@ -15,11 +15,11 @@ The workflow progressed from basic switch-operated loops to more advanced config
 
 ###  Task 1 – LED Control Circuits
 
-This task focused on engineering and evaluating basic LED control circuits using breadboard prototyping techniques. Through a series of progressive iterations, the circuit was modified by integrating a switch and a potentiometer to explore distinct methods of managing circuit continuity and LED brightness.
+This task introduced the basics of building and testing simple LED circuits on a breadboard. By using resistors, a switch, and a potentiometer, I observed how different components affected the behaviour and brightness of the LED.
 
-Additionally, the workflow involved analyzing voltage behavior across individual components and capturing electrical metrics with a multimeter to verify the practical relationships between resistance, current flow, and diode illumination.
+Throughout the exercise, I assembled each circuit according to the provided schematic and used a multimeter to measure the voltages at different points. These activities helped me better understand the relationship between resistance, voltage, and LED operation.
 
-###  Components Required
+###  Components Used
 - Resistors: 100 Ω, 220 Ω, 1.0 kΩ, 4.7 kΩ
 - Green LED
 - 1 kΩ potentiometer
@@ -30,9 +30,7 @@ Additionally, the workflow involved analyzing voltage behavior across individual
 
 ###  Task 1.1 - Simple LED Circuit
 
-The objective of this task was to assemble a foundational series circuit using a green LED, resistors, a breadboard, and a 5V power supply to analyze how varying resistance values influence diode behavior. As my introduction to hardware prototyping, navigating the physical component placement and breadboard connections initially required meticulous observation and iterative experimentation. 
-
-Once the circuit was successfully established according to the schematic, a multimeter was used to capture the voltage drop across both the resistor and the LED; systematically swapping the resistors then provided a direct, practical look at the relationship between electrical resistance, circuit voltage behavior, and visible LED brightness.
+This task introduced a basic series circuit using a green LED, resistors, a breadboard, and a 5 V power supply. The circuit was assembled according to the provided schematic, and voltage measurements were taken with a multimeter while changing the resistor values. This allowed me to observe how different resistances affected the LED and the measured voltages across the circuit.
 
 ####  Circuit Setup
 
@@ -47,33 +45,29 @@ Once the circuit was successfully established according to the schematic, a mult
 | 4700            | 2.29            | 2.71              |
 
 ###  Observations
-- The green LED successfully illuminated upon finalizing the circuit connections, confirming proper breadboard continuity.
-- Testing various resistor values demonstrated that higher resistance limits current flow, directly causing a visible reduction in LED brightness.
-- While the voltage drop across the resistors shifted dynamically with changing resistance values, the voltage across the LED remained comparatively stable.
-- Capturing these metrics with a multimeter provided a concrete, practical understanding of Ohm's law and diode behavior, while building essential troubleshooting and measurement skills.
+- The LED illuminated once the circuit was assembled correctly.
+- Increasing the resistance reduced the LED's brightness.
+- The voltage measurements changed with different resistor values, showing how resistance affects the circuit.
+- Using the multimeter helped me better understand the relationship between resistance, voltage, and LED behaviour.
 
 
 ###  Task 1.2 – Switchable LED Circuit
 
-The objective of this task was to extend the foundational LED circuit by integrating a two-position switch in series with the resistor and LED to control current flow. This configuration focused on analyzing how physical switches open and close electrical paths to modulate diode behavior.
-
-During assembly, the circuit's functionality was verified by toggling the switch between its active and inactive states to observe the immediate impact on the LED. Furthermore, the physical orientation of the switch was reversed during testing to empirically confirm whether its direction influenced overall circuit operation.
+This task extended the basic LED circuit by adding a two-position switch to control the flow of current. The circuit was assembled according to the provided schematic, and the switch was used to turn the LED on and off. I also tested the switch in different orientations to observe whether its position affected the operation of the circuit.
 
 ####  Circuit Setup
 
 <img width="300" height="400" alt="Task 1 2" src="https://github.com/user-attachments/assets/204812d7-938a-4fca-a320-c0b3e02d4137" />
 
 ###  Observations
-- Closing the switch completed the electrical path and successfully illuminated the LED, while opening it interrupted the current flow and turned the diode off, clearly demonstrating how mechanical switches modulate circuit continuity.
-- Reversing the physical orientation of the switch had no impact on functionality, confirming that it operates purely as a directional-independent mechanical contact to open or close the circuit.
-- Engaging with this configuration provided a direct, practical validation of how maintaining or breaking a circuit path dictates individual component behavior.
+- Closing the switch completed the circuit and turned the LED on, while opening the switch turned it off.
+- Reversing the orientation of the switch did not affect how the circuit operated.
+- This task helped me understand how a switch controls the flow of current by opening and closing the circuit.
 
 
 ###  Task 1.3 – Dimmable LED Circuit
 
-The objective of this task was to integrate a 1 kΩ potentiometer into the existing circuit to analyze how variable resistance alters voltage distribution and modulates LED intensity. Following the provided schematic, the middle pin was configured as the wiper to establish a variable output voltage path.
-
-Assembling this layout demanded careful attention to correct pin orientation to accurately map how changing resistance values would dictate circuit behavior. Once the architecture was verified, the potentiometer was rotated gradually, allowing for the direct tracking of shifting voltage metrics alongside the corresponding transition in LED brightness.
+This task introduced a 1 kΩ potentiometer into the LED circuit to observe how changing the resistance affected the LED's brightness. After assembling the circuit according to the provided schematic, I rotated the potentiometer while recording the voltage measurements with a multimeter. This allowed me to compare the measured values with the changes in the LED's brightness.
 
 ####  Circuit Setup
 
@@ -88,9 +82,9 @@ Assembling this layout demanded careful attention to correct pin orientation to 
 | OFF          | 0.37              | 4.58            |
 
 ###  Observations
-- Rotating the potentiometer gradually transitioned the LED from full brightness to dim before turning it completely off, demonstrating how variable resistance directly regulates current flow.
-- Increasing the resistance systematically restricted current and lowered the LED's intensity, with shifting voltage measurements across the circuit validating the relationship between resistance and voltage distribution.
-- Engaging with this configuration provided a practical foundation in using potentiometers to achieve precise, analog-style control within electronic systems.
+- Rotating the potentiometer gradually changed the brightness of the LED.
+- The measured voltages changed as the potentiometer was adjusted, showing how the circuit responded to different resistance values.
+- This task helped me understand how a potentiometer can be used to vary the behaviour of a simple LED circuit.
 
 ####  Demonstration
 
@@ -99,12 +93,9 @@ https://github.com/user-attachments/assets/0e08ca2e-6de7-4b52-b0a2-b69a115ee704
 
 ###  Task 2 – Transistor Switch Circuit
 
-This task focused on controlling an LED strip by leveraging an N-channel MOSFET transistor and Pulse Width Modulation (PWM) techniques. The primary objective was to evaluate how transistors function as high-efficiency electronic switches and to analyze how PWM signals modulate perceived LED brightness.
+This task introduced the use of a MOSFET to control a 12 V LED strip using a lower-voltage control signal. It also introduced Pulse Width Modulation (PWM), allowing the LED strip to be switched on and off and its brightness to be adjusted under different settings. These activities helped me understand how transistors can be used to control electronic devices in practical circuits.
 
-Divided into two distinct subtasks, the exercise explored both binary transistor switching and dynamic dimming, allowing for a detailed observation of how switching frequencies and duty cycles interact to alter light intensity under varying configurations. Additionally, this work provided practical experience with MOSFET operation, standalone PWM generators, and external power supplies, while reinforcing the critical role of a unified common ground connection across independent electrical systems.
-
-###  Components Required
-
+###  Components Used
 - Resistors: 100 Ω, 10 kΩ
 - PWM Signal Generator + cable
 - Power-supply USB module
@@ -118,30 +109,25 @@ Divided into two distinct subtasks, the exercise explored both binary transistor
 
 ###  Task 2.1 - Switchable LED Strip
 
-The objective of this task was to analyze the operational principles of an N-channel MOSFET as an electronic switch by utilizing a low-voltage control signal to modulate a higher-power 12V LED strip. Following the technical schematic, the architecture was constructed using an IRLZ44N MOSFET, resistors, a manual switch, and independent external power supplies.
-
-Unlike previous foundational loops, this configuration introduced transistor-driven switching, which required careful attention to pin configuration and the implementation of a unified common ground across distinct voltage levels. The MOSFET's gate terminal was tied to the 5V logic control path via the switch, while the drain and source terminals managed the isolated 12V load loop. Navigating the physical transistor terminals and validating the dual-circuit current paths required systematic troubleshooting and precise diagnostic mapping before achieving successful circuit operation.
+This task focused on using a MOSFET to control a 12 V LED strip with a low-voltage control signal. The circuit was assembled according to the provided schematic using a MOSFET, resistors, a switch, and separate power supplies. During the activity, I observed how operating the switch affected the LED strip and became familiar with the basic connections required for the circuit to function.
 
 ####  Circuit Setup
 
 <img width="300" height="400" alt="Task 2 1" src="https://github.com/user-attachments/assets/8583811d-bc04-4062-b846-60e72516c72f" />
 
 ###  Observations
-- Toggling the control switch modulated the gate-to-source voltage ($V_{GS}$) of the MOSFET rather than directly interrupting the high-power load loop.
-- Introducing a 5V logic signal to the gate terminal allowed the transistor to conduct current across the drain and source, successfully completing the isolated 12V circuit to power the LED strip.
-- Removing this gate voltage immediately choked the current path, demonstrating how effectively a low-voltage control input can govern a high-power electronic system.
-- Mapping the physical transistor terminals and establishing a proper common ground required rigorous troubleshooting initially, which ultimately validated the core principles of solid-state switching mechanics and system grounding protocols.
+- Turning the switch on caused the LED strip to light up, while turning it off switched the LED strip off.
+- The MOSFET allowed the LED strip to be controlled using the switch without connecting the switch directly to the LED strip.
+- This task introduced me to using a MOSFET in a simple switching circuit and helped me understand its role in controlling the LED strip.
 
 
 ###  Task 2.2 – Dimmable LED Strip
 
-The objective of this task was to analyze how Pulse Width Modulation (PWM) dynamically regulates the brightness of a 12V LED strip via an N-channel MOSFET, focusing specifically on the visual effects of varying duty cycles and switching frequencies. Constructed around an IRLZ44N transistor, a dedicated PWM signal generator, and an external power supply, this architecture transitioned the project from binary ON/OFF switching to precise dimming control.
-
-The PWM generator, powered by a 5V USB board, delivered the control signal directly to the MOSFET's gate terminal, while the isolated 12V supply energized the LED load loop. Configuring the signal generator and mapping its outputs initially demanded systematic calibration and troubleshooting, ultimately providing an empirical understanding of how high-frequency switching translates into smooth, variable light intensity.
+This task introduced Pulse Width Modulation (PWM) to control the brightness of a 12 V LED strip using a MOSFET. By changing the duty cycle and frequency of the PWM signal, I observed how these settings affected the appearance of the LED strip under different operating conditions.
 
 #### A) Duty Cycle Variation (D)
 
-Maintaining the PWM generator at a fixed frequency of 90 Hz, the duty cycle was systematically adjusted to evaluate its direct impact on the perceived brightness of the LED strip.
+The PWM frequency was kept constant while the duty cycle was adjusted to observe how it affected the brightness of the LED strip.
 
 #####  Circuit Setup
 
@@ -166,14 +152,14 @@ Maintaining the PWM generator at a fixed frequency of 90 Hz, the duty cycle was 
 <img width="300" height="400" alt="Task 2 2 Ae)" src="https://github.com/user-attachments/assets/d22e9e0e-c591-434f-be32-0c35fa031a51" />
 
 ####  Observations
-- Incrementally increasing the duty cycle lengthened the active duration of each switching cycle, causing the LED strip's perceived brightness to scale smoothly from a faint glow to full intensity.
-- Utilizing PWM for brightness control offered noticeably smoother transitions and higher efficiency than purely resistive dimming, as it rapidly cycles the LEDs between full-on and full-off states rather than expending energy to drop voltage through a resistor. 
-- Modulating this on-to-off time ratio effectively demonstrated how pulse-width modulation delivers highly efficient analog-style control over high-power electronic components.  
+- Increasing the duty cycle made the LED strip appear brighter.
+- Lower duty cycle values produced a dimmer LED strip, while higher values increased the brightness.
+- This task demonstrated how changing the duty cycle affects the amount of time the LED remains on during each cycle, which changes its perceived brightness.
 
 
 #### B) Frequency Variation (f)
 
-With the duty cycle held constant at 50%, the PWM frequency was systematically varied to observe and evaluate the resulting switching behavior of the LED strip.
+With the duty cycle kept constant at 50%, the PWM frequency was changed to observe how it affected the appearance of the LED strip. By comparing the LED strip at different frequencies, I was able to observe the visible changes in its behaviour.
 
 #####  Circuit Setup
 
@@ -194,17 +180,18 @@ https://github.com/user-attachments/assets/9359d24f-8974-43af-99d5-4b2e6e588a12
 https://github.com/user-attachments/assets/03f0c349-83cb-4cad-812d-e6dab6092ea7
 
 ####  Observations
-- Lower switching frequencies produced visible blinking because the transition speed between the active and inactive states fell within the detectable threshold of human visual perception.
-- Increasing the frequency caused the rapid switching to outpace human visual processing, blending the pulses together and causing the LED strip to appear continuously illuminated.  
-- Eliminating the flickering effect entirely at higher frequencies demonstrated the critical role that switching frequency plays in maintaining perceived light stability.
-- Analyzing these distinct thresholds provided a clear, practical understanding of how frequency choice directly interacts with human persistence of vision in pulse-width modulation systems.
+- At lower frequencies, the LED strip visibly flickered.
+- As the frequency increased, the flickering became less noticeable and the LED appeared to remain continuously illuminated.
+- This task helped me understand how changing the PWM frequency affects the way the human eye perceives the light from the LED strip.
 
 
 ---
 
 
 ##  Conclusion
-This initial hands-on electronics exercise built my confidence in assembling, analyzing, and debugging breadboard circuits. Step-by-step troubleshooting and multimeter measurements bridged the gap between theory and practice, clarifying voltage distribution and current flow. Key takeaways included observing how adjustments to resistance, switching, duty cycle, and frequency directly affect LED behavior. Furthermore, the transistor and PWM tasks clearly demonstrated how low-voltage signals efficiently control higher-power devices, providing a strong foundation for practical electronic prototyping.
+This exercise gave me my first practical experience with assembling and testing electronic circuits on a breadboard. By building different circuits and taking voltage measurements with a multimeter, I gained a better understanding of how components such as resistors, switches, potentiometers, and MOSFETs affect circuit behaviour.
+
+Working through each task also improved my confidence in reading circuit diagrams, assembling components correctly, and troubleshooting simple circuits when they did not work as expected. Overall, this exercise provided a solid introduction to basic electronic circuits and practical laboratory work.
 
 
 
