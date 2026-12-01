@@ -1,4 +1,4 @@
-# Digital Design & Fabrication Portfolio ((University of Oldenburg, Summer Semester 2026/27))
+# Digital Design & Fabrication Portfolio (University of Oldenburg, Summer Semester 2026/27)
 
 
 ## Student Details
